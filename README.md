@@ -50,11 +50,4 @@
 
 ## 👥 Credits
 
-* **Developer:** `avsft (charlie)`
-* **Testers:** `[pixu](https://youtube.com/@your-link-here)`, `shimul`, and community testers
-
----
-
-## 💬 Support
-
-Need help or found a bug? Post in **#support** on our Discord server.
+* **Developer:** `@avsft (@charliezda)` at discord
