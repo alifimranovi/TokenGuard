@@ -37,7 +37,7 @@
 
 ## ⚙️ Usage & Verification
 
-1. *(Optional)* Pause antivirus temporarily if it blocks the release, then extract `TokenGuard.zip` using password **`1`**.
+1. *(MUST)* Pause antivirus temporarily if it blocks the release, then extract `TokenGuard.zip` using password **`1`**.
 2. Open **TokenGuard** and choose the folders, logs, or config files you want to scan.
 3. Run the scan to detect exposed tokens and auto-revoke any leaks.
 4. Re-enable your antivirus, replace any revoked token with a fresh one, and restart your app or bot.
